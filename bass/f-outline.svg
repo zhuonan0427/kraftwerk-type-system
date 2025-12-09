@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220.54 178.6">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: none;
+        stroke: #fff;
+        stroke-miterlimit: 10;
+        stroke-width: 3px;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <polygon class="cls-1" points="219.04 56.97 219.04 30.01 171.69 30.01 171.67 1.5 119.26 1.5 119.23 1.5 101.28 1.5 48.84 1.5 48.84 29.98 1.5 29.98 1.5 177.1 101.28 177.1 101.28 97.03 219.04 97.03 219.04 70.05 101.28 70.05 101.28 29.98 101.28 28.49 119.23 28.49 119.26 36.73 119.26 56.97 219.04 56.97"/>
+  </g>
+</svg>
